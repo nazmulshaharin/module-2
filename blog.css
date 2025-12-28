@@ -1,0 +1,34 @@
+.header{
+  height: 400px;
+  background-image: url('new.jpg');
+  /* background-repeat: none; */
+  /* background-size: contain; */
+  background-size: 500px;
+}
+h2{
+  text-align: center;
+}
+
+h3{
+  font-size: 30px;
+  text-decoration: overline;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.second{
+  /* display: none; */
+  /* visibility: hidden; */
+}
+.blog{
+  margin: 40px;
+  border: 5px solid tomato;
+  box-shadow: 10px 10px 20px violet;
+}
+.amet{
+  border: 3px solid saddlebrown;
+  /* display: block; */
+  /* display: none; */
+}
+.mohima img{
+  height: 400px;
+  /* width: 200px; */
+}
